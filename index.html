@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>projeto_sites</title>
+</head>
+<body>
+    <!--Local inicial aonde o aluno se apresenta e destaca-se por ser o inicio. -->
+    <h2>Sobre mim</h2>
+<header>Boa tarde! Me chamo Enzo Calegaro Camargo</header>
+<p>
+<!--Nesta área é aonde ficará uma sessão individual aonde se encontra as habilidades em geral do aluno Enzo
+Calegaro Camargo-->
+<section>
+    <fieldset><legend><h2>Minhas habilidades</h2></legend>
+      Sou estudante da Escola Técnica Estadual Monteiro Lobato, atualmente sou capaz <br>
+    de resolver problemas simples em <strong>HTML5</strong>, problemas técnicos em <strong>placas-mães</strong>, <br>
+    além  de que tenho um ótimo <em>networking</em>.<br>
+    </p>
+    </fieldset>
+</section>
+
+<!--Área principal e fundamental onde fica o formulário (a parte mais importante do código)-->
+<main>
+
+        <form action="/enviar-dados" method="POST">
+<!--Local onde será necessário a colocação de um gmail para contanto.-->
+        <fieldset><legend><h2>Formulário de contato</h2></legend>
+
+            <label for="email">Email:</label>
+            <input type="email" placeholder="Exemplo@gmail.com" required> <br>
+        </fieldset>
+<br>
+<!--Área onde a pessoa selecionará a área na qual atua atualmente-->
+        <fieldset><legend><h2>Área de atuação:</h2></legend>
+
+            <label for="css">CSS</label>
+            <input type="radio" name="Área de atuação" value = "1">
+
+            <p><label for="js">JavaScript</label>
+            <input type="radio" name="Área de atuação" value = "2"> </p>
+
+            <p><label for="html">HTML - HTML5</label>
+            <input type="radio" name="Área de atuação" value = "3"> </p>
+
+        </fieldset>
+<p>
+    <!--Onde a pessoa selecionará a sua habilidade na área.-->
+        <fieldset><legend><h2>Sua habilidade</h2></legend>
+        
+            <input type="checkbox" id="html" name="HTML">
+            <label for="html">HTML</label> <br>
+
+            <input type="checkbox" id="c" name="C">
+            <label for="c">C</label> <br>
+
+            <input type="checkbox" id="git" name="GIT">
+            <label for="git">GIT</label> <br>
+
+            <input type="checkbox" id="redes" name="REDES">
+            <label for="redes">REDES</label> <br>
+
+            <p><button type="submit">Enviar</button></p>
+        </fieldset>
+        </form>
+
+    <figure>
+        <img src="abacaxi.webp" alt="abacaxi farmador de aura">
+        <aside>Abacaxi farmador de aura</aside>
+        </figure>
+
+    <footer>
+        <h2>Meu Git</h2>
+
+        <p>
+            <a href="https://github.com/Enzo-kk09/projeto_sites.git">Conheça meu Git!</a>
+        </p>
+    </footer>
+</main>
+</body>
+</html>
